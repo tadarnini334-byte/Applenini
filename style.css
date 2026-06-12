@@ -1,0 +1,858 @@
+body {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+header {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: black;
+    color: aliceblue;
+    gap: 20px;
+}
+
+
+.logo img {
+    width: 50px;
+    height: 50px;
+}
+
+
+nav ul {
+    display: flex;
+    list-style: none;
+    justify-content: space-around;
+    gap: 20px;
+}
+
+.searchicon {
+    display: flex;
+    gap: 20px;
+}
+
+nav ul a {
+    text-decoration: none;
+    color: aliceblue;
+}
+
+
+.offer {
+    display: flex;
+    background-color: rgb(37, 36, 36);
+    color: white;
+    justify-content: center;
+    padding: 10px;
+    font-size: large;
+}
+
+.offer a {
+    text-decoration: none;
+    color: blue;
+    font-size: large;
+}
+
+.gif img {
+    width: 200px;
+    height: 200px;
+    position: absolute;
+    top: 10px;
+    right:683px;
+
+}
+
+.maincontent {
+    display: flex;
+    justify-content: center;
+    background-color: black;
+    color: white;
+    height: 500px;
+
+    align-items: center;
+    position: relative;
+}
+
+.text h3 {
+    margin: 0%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 0%;
+    font-family: cursive;
+    font-size: 25px;
+}
+
+.calenderbtn {
+    background-color: rgb(33, 109, 249);
+    color: white;
+    border-radius: 40px;
+    padding: 10px 30px;
+    font-size: 20px;
+    margin-top: 20px;
+    position: absolute;
+    right:670px;
+}
+
+.calenderbtn :hover{
+ background-color: aliceblue;
+ color: black;
+}
+
+
+.text {
+    padding-top: 100px;
+    margin: 0%;
+}
+
+.text h2 {
+    margin: 0%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 50px;
+}
+
+
+
+
+
+.Iphonemodel {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 70px;
+    position: relative;
+}
+
+
+
+
+.details h1 {
+    display: flex;
+    justify-content: center;
+    font-size: 60px;
+    align-items: center;
+    margin: 0;
+
+}
+
+.details h4 {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 0;
+    font-size: 28PX;
+
+}
+
+.phoneimg {
+    /* position: absolute; */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* .phoneimg img{
+    height: ;
+} */
+
+.buttonclick {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+    margin-top: 30px;
+}
+
+.btn1 {
+    background-color: blue;
+    color: white;
+    justify-content: center;
+    align-items: center;
+    justify-content: space-around;
+    border-radius: 40px;
+    padding: 10px 25px;
+    font-size: 20px;
+
+
+}
+
+.btn2 {
+    color: rgb(5, 116, 234);
+    justify-content: center;
+    align-items: center;
+    justify-content: space-around;
+    border-radius: 40px;
+    padding: 10px 25px;
+    font-size: 20px;
+    border: 2px solid rgb(8, 126, 236);
+
+}
+
+
+.btn1:hover{
+ background-color: rgb(242, 244, 246);
+ color: black;
+}
+
+.btn2:hover{
+ background-color: rgb(9, 125, 226);
+ color: black;
+}
+/* .mac_img img{
+    width:100%;
+    height: 50vh;
+ 
+} */
+
+.mac-section {
+    background-image: linear-gradient(to bottom, rgb(179, 238, 242), rgb(239, 243, 245));
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+}
+
+.macdetails h1 {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 65px;
+    margin: 0;
+    margin-top: 60px;
+    font-family: Arial, Helvetica, sans-serif;
+    padding-top: 20px;
+
+
+}
+
+.macdetails h4 {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 30px;
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    padding-bottom: 15px;
+
+}
+
+.buttonmac {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 40px;
+    border-radius: 40px;
+    padding: 15px 20px;
+    font-size: 20px;
+}
+
+.btn3:hover{
+ background-color: rgb(242, 244, 246);
+ color: black;
+ border: 1px solid black;
+}
+
+.btn3 {
+    border-radius: 50px;
+    padding: 15px 20px;
+    font-size: 20px;
+    width: 160px;
+    border: none;
+    background-color: blue;
+    color: white;
+}
+.btn4:hover{
+ background-color: rgb(19, 125, 231);
+ color: black;
+}
+
+.btn4 {
+    border-radius: 50px;
+    padding: 15px 20px;
+    font-size: 20px;
+    border-color: rgb(18, 131, 193);
+    color: rgb(19, 129, 220);
+}
+
+.macdetails {
+    padding-top: 20px;
+
+}
+
+.mac_img img {
+    width: 1000px;
+}
+
+.grid-section {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    grid-template-rows: repeat(3, 700px);
+    /* height: 100vh; */
+    gap: 15px;
+    position: relative;
+}
+
+.box1 {
+    background-color: rgb(197, 236, 236);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+
+}
+
+.box1 img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.shorttext {
+    /* z-index: 1; */
+    color: black;
+    position: absolute;
+    bottom: 20px;
+    /* right: 600px; */
+    color: aliceblue;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    margin: 0;
+}
+
+.gridbtn {
+    margin-top: 20px;
+    background-color: blue;
+    color: white;
+    border-radius: 50px;
+    padding: 5px 20px;
+    font-size: 20px;
+}
+
+.shorttext h1 {
+    font-weight: bold;
+    font-size: 40px;
+    font-family: Arial, Helvetica, sans-serif;
+    margin: 0;
+
+
+}
+
+.shorttext p {
+    color: white;
+    font-size: 25px;
+    font-family: Arial, Helvetica, sans-serif;
+    margin: 0;
+}
+
+/* box2start */
+
+.box2 {
+    flex-direction: column;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-image: linear-gradient(180deg, rgb(74, 217, 246), rgb(239, 245, 249));
+
+}
+
+.shortshare {
+    margin: 0;
+    flex-direction: column;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.box2img img {
+    width: 600px;
+    height: 300px;
+    object-fit: cover;
+}
+
+.shortshare h1 {
+    font-size: 50px;
+    margin: 0;
+}
+
+.shortshare h4 {
+    font-size: 20px;
+    margin: 0;
+}
+
+
+.box2mainbtn {
+    border-radius: 100px;
+    padding: 15px 20px;
+    gap: 10px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.box2btn1:hover{
+ background-color: rgb(244, 244, 244);
+ color: black;
+}
+
+.box2btn1 {
+    border-radius: 100px;
+    padding: 10px 10px;
+    font-size: 20px;
+    background-color: rgb(23, 38, 247);
+    color: white;
+}
+
+.box2btn2:hover{
+ background-color: rgb(4, 29, 223);
+ color: black;
+}
+
+.box2btn2 {
+    border-radius: 100px;
+    padding: 5px 10px;
+    font-size: 20px;
+    color: rgb(12, 131, 210);
+    border: 2px solid;
+    background-color: transparent;
+}
+
+/* box2 end */
+
+
+/* box3start */
+.box3 {
+    background-color: rgb(8, 9, 9);
+    flex-direction: column;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: white;
+}
+
+.box3img img {
+    width: 600px;
+    height: 300px;
+    object-fit: cover;
+}
+
+.shortshare3 {
+    margin: 0;
+    flex-direction: column;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+
+.shortshare3 h1 {
+    margin: 5px;
+}
+
+.shortshare3 h4 {
+    margin: 5px;
+
+}
+
+
+.box3btn1:hover{
+ background-color: rgb(244, 244, 244);
+ color: black;
+}
+
+.box3btn1 {
+    border-radius: 100px;
+    padding: 10px 10px;
+    font-size: 20px;
+    background-color: rgb(23, 38, 247);
+    color: white;
+}
+
+.box3btn2 {
+    border-radius: 100px;
+    padding: 5px 10px;
+    font-size: 20px;
+    color: rgb(12, 131, 210);
+    border: 2px solid;
+    background-color: transparent;
+}
+.box3btn2:hover{
+ background-color: rgb(244, 244, 246);
+ color: black;
+}
+
+.box3mainbtn {
+    gap: 20px;
+    /* margin-top:10px; */
+    border-radius: 50px;
+    padding: 5px 20px;
+    font-size: 20px;
+    margin-bottom: 30px;
+    display: flex;
+}
+
+/* box3end */
+
+
+/* box4start */
+
+.box4 {
+    background-color: rgb(251, 252, 250);
+    flex-direction: column;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+}
+
+.appleicon4 img {
+    width: 40px;
+    height: 40px;
+    /* position: absolute; */
+    /* right: 514px; */
+}
+
+.appleicon4 {
+    display: flex;
+}
+
+.shortshare4 h1 {
+    margin: 5px;
+}
+
+.shortshare4 h4 {
+    margin: 5px;
+    font-size: 20px;
+
+}
+
+.shortshare4 {
+    margin: 0;
+    flex-direction: column;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.box4img img {
+    width: 600px;
+    height: 300px;
+    object-fit: cover;
+}
+
+.box4mainbtn {
+    border-radius: 50px;
+    padding: 5px 20px;
+    font-size: 20px;
+    margin-bottom: 30px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    display: flex;
+    gap: 20px;
+}
+
+.box4btn1:hover{
+ background-color: rgb(244, 244, 244);
+ color: black;
+}
+
+.box3btn2:hover{
+ background-color: rgb(95, 7, 248);
+ color: black;
+}
+.box4btn1 {
+    border-radius: 
+    100px;
+    padding: 10px 10px;
+    font-size: 20px;
+    background-color: rgb(23, 38, 247);
+    color: white;
+}
+
+.box4btn2 {
+    border-radius: 100px;
+    padding: 5px 10px;
+    font-size: 20px;
+    color: rgb(12, 131, 210);
+    border: 2px solid;
+    background-color: transparent;
+}
+
+/* box4 end here */
+.box5 {
+    background-color: rgb(249, 249, 250);
+    flex-direction: column;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.box5mainbtn {
+    gap: 20px;
+    /* margin-top:10px; */
+    border-radius: 50px;
+    padding: 5px 20px;
+    font-size: 20px;
+    margin-bottom: 30px;
+    display: flex;
+}
+
+.box5img img {
+    width: 600px;
+    height: 300px;
+    object-fit: cover;
+}
+
+.box5btn1 {
+    border-radius: 100px;
+    padding: 10px 10px;
+    font-size: 20px;
+    background-color: rgb(23, 38, 247);
+    color: white;
+}
+
+.box5btn2 {
+    border-radius: 100px;
+    padding: 5px 10px;
+    font-size: 20px;
+    color: rgb(12, 131, 210);
+    border: 2px solid;
+    background-color: transparent;
+}
+
+.shortshare5 h1 {
+    margin: 5px;
+}
+
+.shortshare5 h4 {
+    margin: 5px;
+    font-size: 20px;
+
+}
+
+.shortshare5 {
+    margin: 0;
+    flex-direction: column;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* box5 end here */
+
+.box6 {
+    background-color: rgb(249, 249, 250);
+    flex-direction: column;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.box6mainbtn {
+    gap: 20px;
+    /* margin-top:10px; */
+    border-radius: 50px;
+    padding: 5px 20px;
+    font-size: 20px;
+    margin-bottom: 30px;
+    display: flex;
+}
+
+.box6img img {
+    width: 600px;
+    height: 300px;
+    object-fit: cover;
+}
+
+.box6btn1 {
+    border-radius: 100px;
+    padding: 10px 10px;
+    font-size: 20px;
+    background-color: rgb(23, 38, 247);
+    color: white;
+}
+
+
+
+.shortshare6 h1 {
+    margin: 5px;
+    font-size: 50px;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.shortshare6 h4 {
+    margin: 5px;
+    font-size: 20px;
+
+}
+
+.shortshare6 {
+    margin: 0;
+    flex-direction: column;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.appleicon6 img {
+    width: 40px;
+    height: 40px;
+    /* position: absolute; */
+    right: 468px;
+    top: 1052px;
+}
+
+.appleicon6 {
+    display: flex;
+    align-items: center;
+}
+
+
+
+
+
+
+
+
+
+/* box6 end here */
+
+
+
+.slideshow_container {
+    width: 100%;
+    padding: 10px 0px;
+    overflow: hidden;
+    position: relative;
+    position: relative;
+}
+
+.slideshow {
+    display: flex;
+    gap: 10px;
+    width: 600%;
+    animation: slideshow 12s infinite;
+}
+
+.slides {
+    width: 100%;
+    height: 700px;
+    border-radius: 24px;
+}
+
+.slides img {
+    border-radius: 24px;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+@keyframes slideshow {
+
+    0%,
+    10% {
+        transform: translateX(-10.5%);
+    }
+
+    15%,
+    25% {
+        transform: translateX(-22.5%);
+    }
+
+    30%,
+    40% {
+        transform: translateX(-35.5%);
+    }
+
+    45%,
+    55% {
+        transform: translateX(-48%);
+    }
+
+    60%,
+    70% {
+        transform: translateX(-60.5%);
+    }
+
+    75%,
+    85% {
+        transform: translateX(-73%);
+    }
+
+    90%,
+    100% {
+        transform: translateX(-85%);
+    }
+}
+
+section p{
+    padding: 5px 200px;
+    display: flex;
+    font-family: Arial, Helvetica, sans-serif;
+     color: gray;
+     font-size: 13PX;
+}
+
+.contents{
+    display: flex;
+    position: absolute;
+    top:580px;
+    gap: 20px;
+    align-items: center;
+    padding: 80px;
+    padding-top: 20px;
+   
+}
+.contents button{
+    border-radius: 40px;
+  width: 150px;
+  height: 50px;
+    font-size: 20px;
+    border: 1px solid black;
+}
+.contents h3{
+   color: white;
+   font-family: Arial, Helvetica, sans-serif;
+   font-size:25px;
+
+   
+}
+
+
+.section_grid{
+    grid-template-columns: 1fr 1fr 1fr 1fr 1fr;
+    display: grid;
+    padding: 5px 200px;
+    color:black;
+    list-style: none;
+    font-family: Arial, Helvetica, sans-serif;
+    color: gray;
+     font-size: 15PX;
+     
+}
+.grid li{
+  list-style: none;margin: 8px 0;
+}
+
+.bottom P{
+    display: flex;
+    justify-content:start;
+    align-items: center;
+     padding: 5px 190px;
+     font-family: Arial, Helvetica, sans-serif;
+     color: gray;
+     font-size: 11PX;
+
+}
+
+.grid b{
+    color: black;
+}
+
+section hr{
+    width: 1100px;
+}
